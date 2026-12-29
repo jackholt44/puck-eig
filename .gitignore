@@ -1,0 +1,25 @@
+.venv/
+.uv-cache/
+.pytest_cache/
+__pycache__/
+*.npz
+.mpl-cache/
+checkpoints/
+*.pt
+.ruff_cache/
+
+.ipynb_checkpoints/
+.DS_Store
+notes/
+.vscode/
+
+# Local workspace
+/exercises/
+/AGENTS.md
+/EXECUTION.md
+/GUIDE.md
+/NEXT_CHAPTER.md
+/PLAN.md
+/SPEC.md
+/production/
+/results/angle-noise/note.png

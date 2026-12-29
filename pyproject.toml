@@ -1,0 +1,23 @@
+[project]
+name = "puckeig"
+version = "0.1.0"
+requires-python = ">=3.13,<3.14"
+dependencies = ["numpy==2.2.6", "scipy==1.15.3", "pyyaml==6.0.2"]
+
+[project.optional-dependencies]
+models = ["torch==2.7.1", "matplotlib==3.10.3"]
+
+[dependency-groups]
+dev = ["pytest==8.4.1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+# Matplotlib 3.10 calls deprecated pyparsing shims. Keep numerical and project warnings.
+filterwarnings = [
+    "ignore::pyparsing.PyparsingDeprecationWarning:matplotlib",
+    "ignore::pyparsing.PyparsingDeprecationWarning:pyparsing",
+]
+
+[tool.ruff]
+line-length = 96

@@ -1,0 +1,6 @@
+seed: 1729
+train: 20000
+validation: 2000
+id: 50
+held: 20
+pairs: 10

@@ -1,0 +1,19 @@
+{
+  "config": {
+    "seed": 1729,
+    "train": 20000,
+    "validation": 2000,
+    "id": 50,
+    "held": 20,
+    "pairs": 10
+  },
+  "sha256": {
+    "two_puck_train.npz": "664f2111ea48050324c596a8f81d63fef5416fc141cf31bed52af5efc332c773",
+    "two_puck_validation.npz": "27a55dc0551df63535eee809bea3fe1e3c3c306168ce86b0dac0a73c3a967022",
+    "full_train.npz": "a172182e1f1ae674caca9646ec4b75251f6d8e70bfca666613c41d45c52240f6",
+    "full_validation.npz": "675473fe6e42420207133877eb5cfd1be8bdf34ae9a047c86006d1103be9ca24",
+    "restricted_train.npz": "88029c015c71c70ef7c0907d6d1e6b4eaf4bc79d8e1e682c5b438d057e2c16a1",
+    "restricted_validation.npz": "7733cbaf0745da2554c5007bd458ed65cb64d3774ec335b47451b167d80c845e",
+    "evaluation.npz": "6907c2a3837a979e679a18c42bc9cb237fa473bc5c1802c2e68862fe54035a37"
+  }
+}

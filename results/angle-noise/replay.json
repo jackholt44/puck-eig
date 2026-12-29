@@ -1,0 +1,770 @@
+[
+  {
+    "episode": 0,
+    "seed": 11,
+    "cell": "familiar",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 4.551914400963142e-15,
+      "gain": 1.199402394069793e-07,
+      "kl_before": 1.1994023887962335e-07,
+      "kl_after": 8.326672684688674e-17,
+      "predicted": 1.4662353470251688e-08,
+      "consistent": 4.40709863602784e-08,
+      "consistency_kl": 2.0430003369598104e-07,
+      "gain_puck": 7.476696294028695e-08
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 11,
+    "cell": "familiar",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 6.661338147750939e-16,
+      "gain": 1.1994023918493468e-07,
+      "kl_before": 1.1994023887962335e-07,
+      "kl_after": 5.551115123125783e-17,
+      "predicted": 1.5965714972310252e-08,
+      "consistent": 6.787390594009679e-09,
+      "consistency_kl": 5.138569445645169e-08,
+      "gain_puck": 7.47669639047932e-08
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 11,
+    "cell": "angle",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 1.4432899320127035e-15,
+      "gain": 1.1994023907391238e-07,
+      "kl_before": 1.199402388241122e-07,
+      "kl_after": 1.1102230246251565e-16,
+      "predicted": 2.2947116623539543e-08,
+      "consistent": 2.665723802808273e-08,
+      "consistency_kl": 4.330795615875571e-08,
+      "gain_puck": 7.476696234354208e-08
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 11,
+    "cell": "angle",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 3.552713678800501e-15,
+      "gain": 1.199402397400462e-07,
+      "kl_before": 1.1994023899064565e-07,
+      "kl_after": 8.881784197001252e-16,
+      "predicted": 2.0698891656234508e-08,
+      "consistent": 2.3614711991415405e-09,
+      "consistency_kl": 6.81315325490317e-07,
+      "gain_puck": 7.476696461949928e-08
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 11,
+    "cell": "precision",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 1.4432899320127035e-15,
+      "gain": 1.1994023907391238e-07,
+      "kl_before": 1.1994023876860105e-07,
+      "kl_after": 2.7755575615628914e-16,
+      "predicted": 1.9641098469858065e-08,
+      "consistent": 2.940292948006018e-08,
+      "consistency_kl": 2.1092182297954842e-07,
+      "gain_puck": 7.476696314845377e-08
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 11,
+    "cell": "precision",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 9.020562075079397e-17,
+      "gain": 1.199402399620908e-07,
+      "kl_before": 1.199402388241122e-07,
+      "kl_after": 4.440892098500626e-16,
+      "predicted": 3.190712993816902e-08,
+      "consistent": 1.1612093064883311e-08,
+      "consistency_kl": 8.531739452699583e-07,
+      "gain_puck": 7.476696417541007e-08
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 11,
+    "cell": "both",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 6.661338147750939e-16,
+      "gain": 1.1994023907391238e-07,
+      "kl_before": 1.1994023876860105e-07,
+      "kl_after": 1.6653345369377348e-16,
+      "predicted": 2.28806775470769e-08,
+      "consistent": 3.0627395730675744e-08,
+      "consistency_kl": 4.282835938673735e-08,
+      "gain_puck": 7.476696316233156e-08
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 11,
+    "cell": "both",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 1.457167719820518e-15,
+      "gain": 1.199402397400462e-07,
+      "kl_before": 1.1994023887962335e-07,
+      "kl_after": 4.440892098500626e-16,
+      "predicted": 3.101060752630502e-08,
+      "consistent": 1.111452532787105e-08,
+      "consistency_kl": 8.412373708743814e-07,
+      "gain_puck": 7.476696239905323e-08
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 11,
+    "cell": "familiar",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 3.3306690738754696e-15,
+      "gain": 1.2807000460135498e-08,
+      "kl_before": 1.28070005711578e-08,
+      "kl_after": 1.1102230246251565e-16,
+      "predicted": 2.124556791605059e-08,
+      "consistent": 1.5451076806893838e-08,
+      "consistency_kl": 2.5630338407189868e-08,
+      "gain_puck": 1.0665857730352002e-07
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 11,
+    "cell": "familiar",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 3.1086244689504383e-15,
+      "gain": 1.2807000793202405e-08,
+      "kl_before": 1.2807000682180103e-08,
+      "kl_after": 1.1102230246251565e-16,
+      "predicted": 2.9577757132415172e-08,
+      "consistent": 8.621775127171105e-09,
+      "consistency_kl": 2.386936737153178e-08,
+      "gain_puck": 1.0665857763658693e-07
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 11,
+    "cell": "angle",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 3.1086244689504383e-15,
+      "gain": 1.2807000793202405e-08,
+      "kl_before": 1.2807000654424527e-08,
+      "kl_after": 0.0,
+      "predicted": 1.9980041510159197e-08,
+      "consistent": 1.169851765459029e-08,
+      "consistency_kl": 2.2176308359100894e-09,
+      "gain_puck": 1.0665857841374304e-07
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 11,
+    "cell": "angle",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 2.220446049250313e-16,
+      "gain": 1.2807001237291615e-08,
+      "kl_before": 1.2807000626668952e-08,
+      "kl_after": 0.0,
+      "predicted": 2.1024051055640314e-08,
+      "consistent": 1.0591975976859125e-08,
+      "consistency_kl": 2.5248922952414432e-08,
+      "gain_puck": 1.0665857597125239e-07
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 11,
+    "cell": "precision",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 4.6629367034256575e-15,
+      "gain": 1.28070005711578e-08,
+      "kl_before": 1.2807000709935679e-08,
+      "kl_after": 0.0,
+      "predicted": 2.5086127730666874e-08,
+      "consistent": 5.981297124257878e-10,
+      "consistency_kl": 1.608571180422569e-08,
+      "gain_puck": 1.0665857752556462e-07
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 11,
+    "cell": "precision",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 6.661338147750939e-16,
+      "gain": 1.280700101524701e-08,
+      "kl_before": 1.2807000654424527e-08,
+      "kl_after": 2.220446049250313e-16,
+      "predicted": 3.0505411863224197e-08,
+      "consistent": 5.3457090004593866e-09,
+      "consistency_kl": 2.1068259137280165e-08,
+      "gain_puck": 1.0665857752556462e-07
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 11,
+    "cell": "both",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 4.218847493575595e-15,
+      "gain": 1.2807000793202405e-08,
+      "kl_before": 1.2807000682180103e-08,
+      "kl_after": 2.220446049250313e-16,
+      "predicted": 2.5340522125105736e-08,
+      "consistent": 6.890070680665161e-09,
+      "consistency_kl": 2.6138631037397886e-08,
+      "gain_puck": 1.0665857796965383e-07
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 11,
+    "cell": "both",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 4.440892098500626e-16,
+      "gain": 1.2807001237291615e-08,
+      "kl_before": 1.2807000626668952e-08,
+      "kl_after": 4.440892098500626e-16,
+      "predicted": 3.1330786187666604e-08,
+      "consistent": 8.010193619512052e-10,
+      "consistency_kl": 1.9081520807873176e-08,
+      "gain_puck": 1.0665857819169844e-07
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 22,
+    "cell": "familiar",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 4.551914400963142e-15,
+      "gain": 1.0495272873001227e-08,
+      "kl_before": 1.049527253993432e-08,
+      "kl_after": 1.1102230246251565e-16,
+      "predicted": 2.2558915124815115e-08,
+      "consistent": 1.5141361831005895e-08,
+      "consistency_kl": 7.573334990379488e-09,
+      "gain_puck": 3.2723617815477724e-08
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 22,
+    "cell": "familiar",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 2.220446049250313e-15,
+      "gain": 1.049527298402353e-08,
+      "kl_before": 1.049527253993432e-08,
+      "kl_after": 1.1102230246251565e-16,
+      "predicted": 4.384511914645728e-08,
+      "consistent": 5.459194873935758e-09,
+      "consistency_kl": 3.0578413100224022e-09,
+      "gain_puck": 3.272361709383276e-08
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 22,
+    "cell": "angle",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 1.4432899320127035e-15,
+      "gain": 1.0495272761978924e-08,
+      "kl_before": 1.049527253993432e-08,
+      "kl_after": 1.1102230246251565e-16,
+      "predicted": 3.151342631291243e-08,
+      "consistent": 3.558523511970613e-08,
+      "consistency_kl": 2.986639602298169e-09,
+      "gain_puck": 3.2723618315078085e-08
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 22,
+    "cell": "angle",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 4.6629367034256575e-15,
+      "gain": 1.0495272761978924e-08,
+      "kl_before": 1.0495272512178744e-08,
+      "kl_after": 2.220446049250313e-16,
+      "predicted": 2.2976076874403617e-08,
+      "consistent": 8.928648015382734e-09,
+      "consistency_kl": 4.057115962630142e-09,
+      "gain_puck": 3.2723618315078085e-08
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 22,
+    "cell": "precision",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 1.4432899320127035e-15,
+      "gain": 1.0495272873001227e-08,
+      "kl_before": 1.0495272373400866e-08,
+      "kl_after": 2.7755575615628914e-16,
+      "predicted": 2.424009129531335e-08,
+      "consistent": 1.333479970888618e-08,
+      "consistency_kl": 5.6200944453799195e-09,
+      "gain_puck": 3.2723618259566933e-08
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 22,
+    "cell": "precision",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 9.020562075079397e-17,
+      "gain": 1.0495273539135042e-08,
+      "kl_before": 1.049527253993432e-08,
+      "kl_after": 2.220446049250313e-16,
+      "predicted": 1.6601816810180026e-08,
+      "consistent": 1.6205750630327032e-10,
+      "consistency_kl": 1.7254926332199716e-07,
+      "gain_puck": 3.272361892570075e-08
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 22,
+    "cell": "both",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 6.661338147750939e-16,
+      "gain": 1.049527298402353e-08,
+      "kl_before": 1.0495272567689895e-08,
+      "kl_after": 3.3306690738754696e-16,
+      "predicted": 3.0476420831426765e-08,
+      "consistent": 3.651524493886171e-08,
+      "consistency_kl": 4.667419780529647e-09,
+      "gain_puck": 3.2723618759167294e-08
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 22,
+    "cell": "both",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 1.457167719820518e-15,
+      "gain": 1.0495273317090437e-08,
+      "kl_before": 1.049527259544547e-08,
+      "kl_after": 4.440892098500626e-16,
+      "predicted": 1.7279089048471974e-08,
+      "consistent": 5.562053068119965e-09,
+      "consistency_kl": 1.2499092494344666e-07,
+      "gain_puck": 3.272361759343312e-08
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 22,
+    "cell": "familiar",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 3.3306690738754696e-15,
+      "gain": 1.0748717760300508e-07,
+      "kl_before": 1.0748717763076066e-07,
+      "kl_after": 5.551115123125783e-17,
+      "predicted": 7.706514917882323e-08,
+      "consistent": 1.4438457041077157e-08,
+      "consistency_kl": 5.7776545450693995e-08,
+      "gain_puck": 9.00752747390321e-08
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 22,
+    "cell": "familiar",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 1.7763568394002505e-15,
+      "gain": 1.0748717771402738e-07,
+      "kl_before": 1.0748717771402738e-07,
+      "kl_after": 2.220446049250313e-16,
+      "predicted": 8.310900145858113e-08,
+      "consistent": 3.124595687742371e-08,
+      "consistency_kl": 1.1727859194204937e-08,
+      "gain_puck": 9.007527534965476e-08
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 22,
+    "cell": "angle",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 3.1086244689504383e-15,
+      "gain": 1.0748717749198278e-07,
+      "kl_before": 1.0748717763076066e-07,
+      "kl_after": 1.1102230246251565e-16,
+      "predicted": 5.859557711263008e-08,
+      "consistent": 1.124836962462794e-08,
+      "consistency_kl": 8.9290564594946e-09,
+      "gain_puck": 9.007527528026582e-08
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 22,
+    "cell": "angle",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 3.1086244689504383e-15,
+      "gain": 1.0748717749198278e-07,
+      "kl_before": 1.0748717763076066e-07,
+      "kl_after": 1.1102230246251565e-16,
+      "predicted": 5.859557711263008e-08,
+      "consistent": 1.124836962462794e-08,
+      "consistency_kl": 8.9290564594946e-09,
+      "gain_puck": 9.007527528026582e-08
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 22,
+    "cell": "precision",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 2.4424906541753444e-15,
+      "gain": 1.0748717749198278e-07,
+      "kl_before": 1.074871776862718e-07,
+      "kl_after": 4.440892098500626e-16,
+      "predicted": 9.743941459250394e-08,
+      "consistent": 6.16140762299544e-08,
+      "consistency_kl": 9.829830838192777e-09,
+      "gain_puck": 9.007527670967796e-08
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 22,
+    "cell": "precision",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 6.661338147750939e-16,
+      "gain": 1.0748717738096047e-07,
+      "kl_before": 1.074871775752495e-07,
+      "kl_after": 4.440892098500626e-16,
+      "predicted": 7.382109545872595e-08,
+      "consistent": 9.72967249823764e-09,
+      "consistency_kl": 7.662118575169075e-07,
+      "gain_puck": 9.007527568272167e-08
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 22,
+    "cell": "both",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 4.218847493575595e-15,
+      "gain": 1.0748717738096047e-07,
+      "kl_before": 1.0748717763076066e-07,
+      "kl_after": 0.0,
+      "predicted": 7.923176748025895e-08,
+      "consistent": 1.6974905758804226e-08,
+      "consistency_kl": 2.9659436753814994e-08,
+      "gain_puck": 9.007527568272167e-08
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 22,
+    "cell": "both",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 4.440892098500626e-16,
+      "gain": 1.0748717738096047e-07,
+      "kl_before": 1.0748717754749393e-07,
+      "kl_after": 0.0,
+      "predicted": 8.085340730268342e-08,
+      "consistent": 1.1591011941924911e-08,
+      "consistency_kl": 5.111002170377077e-07,
+      "gain_puck": 9.007527590476627e-08
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 33,
+    "cell": "familiar",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 4.551914400963142e-15,
+      "gain": 3.223047162492776e-09,
+      "kl_before": 3.2230472457595027e-09,
+      "kl_after": 5.551115123125783e-17,
+      "predicted": 8.635540638124439e-08,
+      "consistent": 7.833557968961458e-09,
+      "consistency_kl": 1.209487263675868e-07,
+      "gain_puck": 1.0399724459375648e-07
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 33,
+    "cell": "familiar",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 2.4424906541753444e-15,
+      "gain": 3.223046718403566e-09,
+      "kl_before": 3.223047148614988e-09,
+      "kl_after": 2.220446049250313e-16,
+      "predicted": 1.034607237104801e-07,
+      "consistent": 5.202901920409175e-08,
+      "consistency_kl": 4.52943776027559e-08,
+      "gain_puck": 1.039972455929572e-07
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 33,
+    "cell": "angle",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 1.4432899320127035e-15,
+      "gain": 3.2230470514704734e-09,
+      "kl_before": 3.2230471902483515e-09,
+      "kl_after": 1.1102230246251565e-16,
+      "predicted": 1.0355406254713984e-07,
+      "consistent": 4.092293304225336e-08,
+      "consistency_kl": 2.943988478693038e-08,
+      "gain_puck": 1.0399724771625873e-07
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 33,
+    "cell": "angle",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 4.440892098500626e-15,
+      "gain": 3.2230467392202478e-09,
+      "kl_before": 3.223047162492776e-09,
+      "kl_after": 3.3306690738754696e-16,
+      "predicted": 8.756300462486877e-08,
+      "consistent": 1.9299906617309404e-08,
+      "consistency_kl": 9.453012572713249e-08,
+      "gain_puck": 1.0399724592602411e-07
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 33,
+    "cell": "precision",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 1.4432899320127035e-15,
+      "gain": 3.2230468294258685e-09,
+      "kl_before": 3.223047287392866e-09,
+      "kl_after": 1.6653345369377348e-16,
+      "predicted": 9.23737260571933e-08,
+      "consistent": 7.603222607066584e-09,
+      "consistency_kl": 1.5095557845401508e-07,
+      "gain_puck": 1.0399724531540144e-07
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 33,
+    "cell": "precision",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 9.020562075079397e-17,
+      "gain": 3.223046496358961e-09,
+      "kl_before": 3.2230471902483515e-09,
+      "kl_after": 6.661338147750939e-16,
+      "predicted": 9.792885835580023e-08,
+      "consistent": 2.412118524364182e-08,
+      "consistency_kl": 3.8282887748763983e-07,
+      "gain_puck": 1.039972454819349e-07
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 33,
+    "cell": "both",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 6.661338147750939e-16,
+      "gain": 3.223046940448171e-09,
+      "kl_before": 3.2230472041261393e-09,
+      "kl_after": 1.6653345369377348e-16,
+      "predicted": 9.887197149893723e-08,
+      "consistent": 3.689939348516802e-08,
+      "consistency_kl": 2.8126435867859012e-08,
+      "gain_puck": 1.0399724612031314e-07
+    }
+  },
+  {
+    "episode": 0,
+    "seed": 33,
+    "cell": "both",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 1.457167719820518e-15,
+      "gain": 3.2230458302251463e-09,
+      "kl_before": 3.223047162492776e-09,
+      "kl_after": 6.661338147750939e-16,
+      "predicted": 9.688665947304997e-08,
+      "consistent": 2.279113534009447e-08,
+      "consistency_kl": 3.101565249075122e-07,
+      "gain_puck": 1.0399724681420253e-07
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 33,
+    "cell": "familiar",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 3.3306690738754696e-15,
+      "gain": 1.3188102188088635e-07,
+      "kl_before": 1.3188102201966423e-07,
+      "kl_after": 0.0,
+      "predicted": 4.19376721683129e-08,
+      "consistent": 1.9986511112790595e-08,
+      "consistency_kl": 9.316038326878662e-08,
+      "gain_puck": 3.826687647312532e-08
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 33,
+    "cell": "familiar",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 7.771561172376096e-15,
+      "gain": 1.3188102221395326e-07,
+      "kl_before": 1.318810219363975e-07,
+      "kl_after": 5.551115123125783e-17,
+      "predicted": 2.4302767021033844e-08,
+      "consistent": 1.0969916086622788e-09,
+      "consistency_kl": 4.524888960050211e-08,
+      "gain_puck": 3.826687533514672e-08
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 33,
+    "cell": "angle",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 3.1086244689504383e-15,
+      "gain": 1.3188102199190865e-07,
+      "kl_before": 1.3188102190864193e-07,
+      "kl_after": 0.0,
+      "predicted": 2.515585223461514e-08,
+      "consistent": 1.1570225555423974e-08,
+      "consistency_kl": 4.0833165494691404e-08,
+      "gain_puck": 3.826687605679169e-08
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 33,
+    "cell": "angle",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 6.217248937900877e-15,
+      "gain": 1.3188102188088635e-07,
+      "kl_before": 1.3188102201966423e-07,
+      "kl_after": 0.0,
+      "predicted": 2.268727389287406e-08,
+      "consistent": 3.0881919521608125e-08,
+      "consistency_kl": 2.6895387666980852e-08,
+      "gain_puck": 3.826687522412442e-08
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 33,
+    "cell": "precision",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 4.6629367034256575e-15,
+      "gain": 1.3188102176986405e-07,
+      "kl_before": 1.318810219363975e-07,
+      "kl_after": 0.0,
+      "predicted": 3.8788611655959926e-08,
+      "consistent": 1.133147414789093e-08,
+      "consistency_kl": 1.0243050128921904e-07,
+      "gain_puck": 3.826687522412442e-08
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 33,
+    "cell": "precision",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 6.661338147750939e-16,
+      "gain": 1.3188102165884175e-07,
+      "kl_before": 1.318810219363975e-07,
+      "kl_after": 6.661338147750939e-16,
+      "predicted": 2.294777134981274e-08,
+      "consistent": 3.869057532690512e-09,
+      "consistency_kl": 5.203580355495063e-07,
+      "gain_puck": 3.826687522412442e-08
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 33,
+    "cell": "both",
+    "budget": 2,
+    "absolute_error": {
+      "oracle": 3.1086244689504383e-15,
+      "gain": 1.3188102176986405e-07,
+      "kl_before": 1.3188102196415308e-07,
+      "kl_after": 0.0,
+      "predicted": 1.9882708590657217e-08,
+      "consistent": 5.305453215642686e-08,
+      "consistency_kl": 2.016846319813359e-08,
+      "gain_puck": 3.8266875446169024e-08
+    }
+  },
+  {
+    "episode": 500,
+    "seed": 33,
+    "cell": "both",
+    "budget": 128,
+    "absolute_error": {
+      "oracle": 4.440892098500626e-16,
+      "gain": 1.3188102176986405e-07,
+      "kl_before": 1.3188102190864193e-07,
+      "kl_after": 0.0,
+      "predicted": 2.6734298330666206e-08,
+      "consistent": 2.5964092126296023e-09,
+      "consistency_kl": 4.900156553855339e-07,
+      "gain_puck": 3.826687522412442e-08
+    }
+  }
+]

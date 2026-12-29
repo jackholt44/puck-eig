@@ -1,0 +1,3 @@
+# Versioned as lossless .json.gz files by scripts/archive.py.
+/e3-full-*.json
+/e3-restricted-*.json

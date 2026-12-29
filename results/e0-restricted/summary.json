@@ -1,0 +1,250 @@
+{
+  "inputs": [
+    "results/e0-restricted-11.json",
+    "results/e0-restricted-22.json",
+    "results/e0-restricted-33.json"
+  ],
+  "summaries": [
+    {
+      "condition": "before",
+      "split": "id",
+      "method": "model",
+      "metric": "nll",
+      "mean": 6.431922465953511,
+      "seed_se": 0.008106854592538392,
+      "episode_se": 0.04534670491693701,
+      "episodes": 500
+    },
+    {
+      "condition": "before",
+      "split": "id",
+      "method": "model",
+      "metric": "ece",
+      "mean": 0.011393057036245158,
+      "seed_se": 0.0017214439681035073,
+      "episode_se": null,
+      "episodes": 1
+    },
+    {
+      "condition": "before",
+      "split": "id",
+      "method": "oracle_full",
+      "metric": "nll",
+      "mean": 6.218191321050502,
+      "seed_se": 0.0,
+      "episode_se": 0.03762090733709771,
+      "episodes": 500
+    },
+    {
+      "condition": "before",
+      "split": "id",
+      "method": "oracle_full",
+      "metric": "ece",
+      "mean": 0.005609416145580341,
+      "seed_se": 6.133173666733496e-19,
+      "episode_se": null,
+      "episodes": 1
+    },
+    {
+      "condition": "before",
+      "split": "id",
+      "method": "oracle_train",
+      "metric": "nll",
+      "mean": 6.18993645108102,
+      "seed_se": 0.0,
+      "episode_se": 0.03796066361767954,
+      "episodes": 500
+    },
+    {
+      "condition": "before",
+      "split": "id",
+      "method": "oracle_train",
+      "metric": "ece",
+      "mean": 0.0027096684355438806,
+      "seed_se": 0.0,
+      "episode_se": null,
+      "episodes": 1
+    },
+    {
+      "condition": "after",
+      "split": "id",
+      "method": "model",
+      "metric": "nll",
+      "mean": 5.960483459114518,
+      "seed_se": 0.010449723790519465,
+      "episode_se": 0.03221293918805953,
+      "episodes": 500
+    },
+    {
+      "condition": "after",
+      "split": "id",
+      "method": "model",
+      "metric": "ece",
+      "mean": 0.0041201626183017155,
+      "seed_se": 0.001807522122086796,
+      "episode_se": null,
+      "episodes": 1
+    },
+    {
+      "condition": "after",
+      "split": "id",
+      "method": "oracle_full",
+      "metric": "nll",
+      "mean": 5.651317574129965,
+      "seed_se": 0.0,
+      "episode_se": 0.04988439813913916,
+      "episodes": 500
+    },
+    {
+      "condition": "after",
+      "split": "id",
+      "method": "oracle_full",
+      "metric": "ece",
+      "mean": 0.005438370294704585,
+      "seed_se": 0.0,
+      "episode_se": null,
+      "episodes": 1
+    },
+    {
+      "condition": "after",
+      "split": "id",
+      "method": "oracle_train",
+      "metric": "nll",
+      "mean": 5.6302490959257385,
+      "seed_se": 0.0,
+      "episode_se": 0.04907130678973783,
+      "episodes": 500
+    },
+    {
+      "condition": "after",
+      "split": "id",
+      "method": "oracle_train",
+      "metric": "ece",
+      "mean": 0.0003301088484070694,
+      "seed_se": 0.0,
+      "episode_se": null,
+      "episodes": 1
+    },
+    {
+      "condition": "before",
+      "split": "held",
+      "method": "model",
+      "metric": "nll",
+      "mean": 6.272730533394756,
+      "seed_se": 0.007258115303330935,
+      "episode_se": 0.029631657249167675,
+      "episodes": 200
+    },
+    {
+      "condition": "before",
+      "split": "held",
+      "method": "model",
+      "metric": "ece",
+      "mean": 0.013366948592955877,
+      "seed_se": 0.004716883202437665,
+      "episode_se": null,
+      "episodes": 1
+    },
+    {
+      "condition": "before",
+      "split": "held",
+      "method": "oracle_full",
+      "metric": "nll",
+      "mean": 6.308302642286782,
+      "seed_se": 6.2803698347351e-16,
+      "episode_se": 0.019540875770092406,
+      "episodes": 200
+    },
+    {
+      "condition": "before",
+      "split": "held",
+      "method": "oracle_full",
+      "metric": "ece",
+      "mean": 0.0032521505998388887,
+      "seed_se": 0.0,
+      "episode_se": null,
+      "episodes": 1
+    },
+    {
+      "condition": "before",
+      "split": "held",
+      "method": "oracle_train",
+      "metric": "nll",
+      "mean": 7.030286163018072,
+      "seed_se": 0.0,
+      "episode_se": 0.05986271334713925,
+      "episodes": 200
+    },
+    {
+      "condition": "before",
+      "split": "held",
+      "method": "oracle_train",
+      "metric": "ece",
+      "mean": 0.010559077258847199,
+      "seed_se": 0.0,
+      "episode_se": null,
+      "episodes": 1
+    },
+    {
+      "condition": "after",
+      "split": "held",
+      "method": "model",
+      "metric": "nll",
+      "mean": 6.061970169204548,
+      "seed_se": 0.025535974412823185,
+      "episode_se": 0.028085004457945997,
+      "episodes": 200
+    },
+    {
+      "condition": "after",
+      "split": "held",
+      "method": "model",
+      "metric": "ece",
+      "mean": 0.011371044548048265,
+      "seed_se": 0.005215812243523071,
+      "episode_se": null,
+      "episodes": 1
+    },
+    {
+      "condition": "after",
+      "split": "held",
+      "method": "oracle_full",
+      "metric": "nll",
+      "mean": 5.860173817366461,
+      "seed_se": 0.0,
+      "episode_se": 0.066904091881843,
+      "episodes": 200
+    },
+    {
+      "condition": "after",
+      "split": "held",
+      "method": "oracle_full",
+      "metric": "ece",
+      "mean": 0.002063149603584346,
+      "seed_se": 0.0,
+      "episode_se": null,
+      "episodes": 1
+    },
+    {
+      "condition": "after",
+      "split": "held",
+      "method": "oracle_train",
+      "metric": "nll",
+      "mean": 6.514552012864314,
+      "seed_se": 0.0,
+      "episode_se": 0.09713498815266686,
+      "episodes": 200
+    },
+    {
+      "condition": "after",
+      "split": "held",
+      "method": "oracle_train",
+      "metric": "ece",
+      "mean": 0.004778619198331377,
+      "seed_se": 0.0,
+      "episode_se": null,
+      "episodes": 1
+    }
+  ],
+  "diagnostics": []
+}

@@ -1,14 +1,22 @@
-# When does searching for information hurt prediction?
+# Which model learnt more from one push?
 
-A simulated puck moves across a flat surface. A predictor sees its stopping distance and chooses one more push. Which slope and sensor precision should it choose to improve its forecast of a future push at 15°?
+A simulated puck receives a flat push. A model forecasts its peak uphill displacement on a second push, then uses that measurement to predict a fresh reading at 15°. A numerical Bayesian reference lets us score the forecast and the update separately.
 
-The simulator gives an independent Bayesian reference. That makes it possible to compare the information available in a probe, how much the model expects to learn and how much its prediction improves.
+**In nine matched comparisons, the model trained to predict precise readings forecast the second push better. The model trained to use precise readings as evidence predicted the later push better.** At 0.5 cm noise, their respective advantages averaged 0.121 and 0.453 bits of KL error. Shallow angles accounted for much of the difference. This follow-up compares two training distributions in one small DeepSets architecture.
 
-**At the angles selected by the restricted model, more precise readings offered 0.235 additional bits of information, yet the model gained 0.772 fewer bits.** This exploratory comparison holds the chosen angles fixed. It uses three fits of one architecture and 500 in-distribution contexts.
+[Read the study](results/exposure/README.md) · [Methods and reproduction](study/README.md) · [Paired comparisons](results/exposure/sensitivity.csv)
 
-## Walk through the results
+![Paired error differences by training condition](results/exposure/forecast.png)
 
-The notebooks include executed outputs. Start with the first for the physics or go straight to the fourth for the precision comparison. Each runs independently using the files in this repository, with no training or external data downloads.
+A used the restricted range for both roles. B added precise observations, C added precise prediction queries and D added both. Each dot compares fits with the same dataset and fit seed. Negative differences favour the first arm named. Diamonds show means.
+
+## Does a larger search help?
+
+For the restricted model, expected KL beat entropy drop on familiar probes but lost when more precise sensors were available at a budget of 128. That reversal disappeared after training with precise additional observations. A rule using only angle and sensor noise came within about 0.002 bits of the best available oracle information on the wider menus. This pilot offers little room to demonstrate adaptive choice.
+
+## Earlier experiments
+
+The notebooks cover the original experiments and include executed outputs. Start with the first for the physics or go straight to the fourth for the precision comparison. Each runs independently using the files in this repository, with no training or external data downloads.
 
 | Walkthrough | What you can reproduce |
 |---|---|
@@ -37,4 +45,4 @@ bash scripts/reproduce.sh report
 
 [Full results](RESULTS.md) · [Angle and precision analysis](results/angle-noise/README.md) · [Implementation and training](scripts/README.md)
 
-The source is in [src/puckeig](src/puckeig). The saved results include the per-candidate records, compressed for the largest runs. Training data can be regenerated from the configurations. Fitted weights are excluded. The standard errors across fits and contexts are reported separately. All fits share training episodes.
+The source is in [src/puckeig](src/puckeig). The original study includes compressed per-candidate records. The follow-up includes summary tables and scripts to regenerate local per-candidate records. Training data can be regenerated from the configurations. Fitted weights are excluded. The standard errors across fits and contexts are reported separately. The follow-up crosses three datasets with three fit seeds. The original fits within each regime share training episodes.
